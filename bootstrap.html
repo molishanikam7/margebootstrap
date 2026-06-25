@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<style>
+    .options{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        
+    }
+    .back{
+        background-image: url(restourant.jpg);
+        background-repeat: no-repeat;
+        width: 100%;
+        height: 300px;
+        background-size: cover;
+        color: rgb(43, 30, 14);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+        
+    }
+    .navbar{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+    
+    }
+  
+    .card{
+        background-color: rgb(213, 151, 57);
+        box-shadow: 6px 6px 6px 6px rgb(59, 57, 50);
+    }
+    .tag{
+        color: brown;
+   animation: movecard 10s linear;
+  animation-iteration-count: infinite;
+  animation-direction: unset;
+    }
+          @keyframes movecard{
+  0%{
+    transform: translatex(0px);
+  }
+  100%{
+    transform: translate(1000px);
+  }
+}
+.tag1{
+  color: brown;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+.tag2{
+  color: rgb(157, 119, 24);
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  text-align: center;
+}
+.container img{
+  width: 200px;
+  height: 200px;
+}
+.container1 img{
+width: 100px;
+height: 80px;
+}
+.tag3{
+  text-align: center;
+  color: rgb(205, 180, 133);
+  font-family: inherit;
+  background-color: rgb(120, 53, 28);
+}
+.form{
+  align-items: center;
+  background-color: rgb(164, 119, 65);
+  margin: 80px;
+  color: rgb(227, 219, 219);
+}
+.room{
+  color: rgb(255, 253, 252);
+  background-color: rgb(129, 105, 27);
+}
+.navbar input{
+  height: 50px;
+}
+.navbar button{
+  height: 60px;
+}
+.dish{
+  color: black;
+  background-color: rgb(169, 50, 50);
+}
+.menu{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  background-color: brown;
+  border-radius: 180px;
+}
+.menu img{
+  weight:50px ;
+  height: 120px;
+}
+.discount {
+  background-image: url(discount.jpg);
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 300px;
+  background-position: center;
+}
+.footer{
+  display: flex;
+  flex-direction: row;
+  background-color: black;
+  justify-content: space-between;
+  color: aliceblue;
+}
+.footer img{
+  height: 100px;
+  width: 180PX;
+  border-radius: 50%;
+  justify-content: center;
+}
+.card1{
+  height: auto;
+}
+.tag4{
+  text-align: center;
+}
+.navbar a:hover{
+        color: rgb(255, 253, 253);
+    }
+</style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">sweet & spicy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">about</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            options
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">veg</a></li>
+            <li><a class="dropdown-item" href="#">nonveg</a></li>
+            <li><hr class="dropdown-divider">italian</li>
+            <li><a class="dropdown-item" href="#">indian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">style</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+        <button type="button" class="btn btn-primary position-relative">
+  bookings
+  <span id="not" class="badge text-bg-danger">notifications</span>
+    <span class="visually-hidden">unread messages</span>
+  </span>
+</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<br>
+<div class="back">
+    <h3>sweet and spicy</h3>
+    <h5> where test , interior and peace all are just for you</h5>
+    <h2> BEST TEST</h2>
+    <h2> BEST VIBE</h2>
+    <h2> BEST SERVICE</h2>
+    <h2> BEST PLACE</h2>
+</div>
+<br>
+<hr>
+<div class="tag">
+<h3> best of our restorent</h3></div>
+<div class="options">
+    <div class="card" style="width: 18rem;">
+  <img src="images (3).jpg" class="card-img-top" alt="no-repeat">
+  <div class="card-body">
+    <h5 class="card-title">***** 5 star dish</h5>
+    <p class="card-text">one of the best from our restorent</p>
+    <a href="#" class="btn btn-danger">check</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="images (2).jpg" class="card-img-top" alt="no-repeat">
+  <div class="card-body">
+    <h5 class="card-title">**** 4 star dish</h5>
+    <p class="card-text">one of the best from our restorent</p>
+    <a href="#" class="btn btn-danger"></button>check</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="images (1).jpg" class="card-img-top" alt="no-repeat">
+  <div class="card-body">
+    <h5 class="card-title">*** 3 star dish</h5>
+    <p class="card-text">one of the best from our restorent</p>
+    <a href="#" class="btn btn-danger">check</a>
+  </div>
+</div>
+</div>
+<hr>
+<br>
+<div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images (6).jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>best service</h5>
+        <p>client friendly service </p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images (5).jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>BIG DINNER HALL</h5>
+        <p>full of space dinner hall for parties and functions</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images (4).jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>outdoor seating</h5>
+        <p> best out side seating arengntments are available</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> <div class="tag1">
+ <br><hr>
+ <div class="discount">
+<h2> some special offers</h2>
+ </div>
+ <br>
+ <div class="menu">
+<div class="card" style="width: 18rem;">
+  <img src="menu.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">desert</h5>
+    <p class="card-text">with main dish desert have 20% discount</p>
+    <a href="#" class="btn btn-primary">ADD</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="menu2.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">italian dishes</h5>
+    <p class="card-text">on italian dishes you can get 5% discount</p>
+    <a href="#" class="btn btn-primary">ADD</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="menu3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">korean deserts</h5>
+    <p class="card-text">with korean dishes you can get korean sushies also</p>
+    <a href="#" class="btn btn-primary">ADD</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="menu4.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">momos</h5>
+    <p class="card-text">on momo plater you can get 7% discount</p>
+    <a href="#" class="btn btn-primary">ADD</a>
+  </div>
+</div>
+ </div>
+<br><hr>
+<h3>room and staying villas are available</h3></div>
+<div class="room">
+<div class="container text-center">
+  <div class="row  border ">
+    <div class="col border">
+     single rooms
+    </div>
+    <div class="col border">
+      family halls
+    </div>
+  </div>
+  <div class="row border">
+    <div class="col border">
+      <img src="room.jpg">
+      without AC
+    </div>
+    <div class="col border">
+      <img src="images (7).jpg">
+      with ac
+    </div>
+    <div class="col border">
+      <img src="fmroom.jpg">
+      family with AC 
+    </div>
+  </div>
+</div>
+</div>
+<hr>
+<div class="tag2">
+<h3>both menu options are avalivble</h3>
+<P>EVERY DISH IS PREPARED SEPRETLY</P></div>
+<div class="dish">
+<div class="container1 text-center">
+  <div class="row border">
+    <div class="col-sm-3 border">
+      MENU STYLE
+    </div>
+    <div class="col-sm-9">
+      <div class="row border">
+        <div class="col-8 col-sm-6 border">
+         <img src="veg.png"> VEG
+        </div>
+        <div class="col-4 col-sm-6 border">
+         <img src="nonveg.png" >NON-VEG
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+<hr>
+<div class="tag3">
+  <h2> <-online booking is avalible -></h2>
+</div>
+<div class="form">
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="enter you email">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Enter any special requirment</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+<label for="exampleDataList" class="form-label">requirments </label>
+<input class="form-control" list="datalistOptions" id="your requirments" placeholder="which things you want to add">
+<datalist id="datalistOptions">
+  <option value="food">
+  <option value="swimming pool">
+  <option value="part hall">
+  <option value="rooms count">
+  <option value="any other">
+</datalist>
+<button type="button" class="btn btn-danger">done</button>
+</div>
+<hr>
+<div class="tag4">
+<h3>join us on</h3></div>
+<div class="footer">
+<div class="card1" style="width: 18rem;">
+  <img src="fc.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy </p>
+</div>
+</div>
+<div class="card1" style="width: 18rem;">
+  <img src="instA.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy01</p>
+  </div>
+</div>
+<div class="card1" style="width: 18rem;">
+  <img src="telegram.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy</p>
+  </div>
+</div>
+<div class="card1" style="width: 18rem;">
+  <img src="snap.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy</p>
+  </div>
+</div>
+</div>
+</div>
+</body>
+</html>
