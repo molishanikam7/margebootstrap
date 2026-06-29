@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        .room{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        .card{
+            border-radius: 20px;
+             background-color: black;
+             color: aliceblue;
+             
+        }
+        .card:hover{
+           transform:scale(0.9);
+          background-color: rgb(78, 20, 20);
+          box-shadow: 20px 10px 10px 8px gray;
+        }
+        .card img{
+            border-radius: 50%;
+        }
+        .events{
+          display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+        }
+        .card1:hover{
+          transform:scale(0.9);
+          background-color: rgb(78, 20, 20);
+        }
+        .card1{
+          background-color: black;
+          color: aliceblue;
+          text-align: center;
+          border: 2px solid yellow;
+          font-family: unset;
+          box-shadow: 1px 1px 10px 10px rgb(50, 10, 10);
+        }
+        .card1 img{
+          height: 100px;
+          width: 150px;
+          border-radius: 50%;
+          justify-content: center;
+        }
+      #party{
+        text-align: center;
+        color: rgb(155, 101, 20);
+        font-family: sans-serif;
+        background-color: bisque;
+      }
+      #place{
+         text-align: center;
+        color: rgb(155, 101, 20);
+        font-family: sans-serif;
+        background-color: antiquewhite;
+      }
+      .tag4{
+        text-align: center;
+        color: rgb(54, 39, 21);
+        background-color: rgb(118, 105, 33);
+        text-decoration: underline;
+  
+      }
+      .footer{
+        display: flex;
+        flex-direction: row;
+        background-color:rgb(3, 2, 2);
+        color: aliceblue;
+      }
+      .footer img{
+        border-radius: 50%;
+        height: 70px;
+        width: 60px;
+      }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">sweet & spicy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="bootstrap.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="resabout.html">about</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            options
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">veg</a></li>
+            <li><a class="dropdown-item" href="#">nonveg</a></li>
+            <li><hr class="dropdown-divider">italian</li>
+            <li><a class="dropdown-item" href="#">indian</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link disabled" aria-disabled="true">style</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+        <button type="button" class="btn btn-primary position-relative">
+  bookings
+  <span id="not" class="badge text-bg-danger">notifications</span>
+    <span class="visually-hidden">unread messages</span>
+  </span>
+</button>
+      </form>
+    </div>
+  </div>
+</nav><br>
+<div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images (10).jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="images (11).jpg" class="d-block w-100" alt="">
+    </div>
+    <div class="carousel-item">
+      <img src="luxury2.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<br><hr>
+<h2 id="place"> comfort place </h2><br>
+<div class="room">
+    <div class="card" style="width: 18rem;">
+  <img src="room1.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">royal & luxury vibe</h5>
+    <p class="card-text">royal vibe rooms and peacful bads</p>
+    <a href="#" class="btn btn-primary">check</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="room.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">secure room system</h5>
+    <p class="card-text">perfect security and room service</p>
+    <a href="#" class="btn btn-warning">check</a>
+  </div>
+</div>
+<div class="card" style="width: 18rem;">
+  <img src="room3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">family rooms</h5>
+    <p class="card-text">best big rooms for events</p>
+    <a href="#" class="btn btn-danger">check</a>
+  </div>
+</div>
+</div>
+<br><hr>
+<h3 id="party">  party bombs</h3> <br>
+    <div class="events">
+       <div class="card1" style="width: 18rem;">
+  <img src="family party.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">family parties</h5>
+    <p class="card-text">sangeet,wedding and family get to geather.</p>
+    <a href="#" class="btn btn-primary">check</a>
+  </div>
+</div> <div class="card1" style="width: 18rem;">
+  <img src="club.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">friends hang-out</h5>
+    <p class="card-text">friends parties and hangouts</p>
+    <a href="#" class="btn btn-warning">check</a>
+  </div>
+</div> <div class="card1" style="width: 18rem;">
+  <img src="swimmingpool.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">pool parties</h5>
+    <p class="card-text">rain dance and pool vibes</p>
+    <a href="#" class="btn btn-danger">check</a>
+  </div>
+</div>
+    </div><br><hr>
+    <div class="tag4">
+<h3>join us on</h3></div>
+<div class="footer">
+  <p>@sweet&spicy</p><br><hr>
+   <p>sweet&spicy@gmail.com</p>
+<div class="card2" style="width: 18rem;">
+  <img src="fc.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy </p>
+</div>
+</div>
+<div class="card2" style="width: 18rem;">
+  <img src="instA.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy01</p>
+  </div>
+</div>
+<div class="card2" style="width: 18rem;">
+  <img src="telegram.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy</p>
+  </div>
+</div>
+<div class="card2" style="width: 18rem;">
+  <img src="snap.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <p class="card-text">sweet & spicy</p>
+  </div>
+</div>
+</div>
+</div></div>
+</body>
+</html>
